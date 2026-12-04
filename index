@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новогоднее меню 🎄</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: #f0e6d3;
+        }
+        .menu-card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            border-radius: 24px;
+            max-width: 700px;
+            width: 100%;
+            padding: 50px 40px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.2rem;
+            color: #ffd700;
+            margin-bottom: 10px;
+            font-weight: normal;
+            letter-spacing: 2px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #a8b2c1;
+            margin-bottom: 40px;
+            font-style: italic;
+            font-size: 1rem;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .section-title {
+            color: #ffd700;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            border-bottom: 1px solid rgba(255, 215, 0, 0.3);
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+        .item {
+            margin-bottom: 12px;
+            padding-left: 15px;
+            border-left: 2px solid rgba(255, 215, 0, 0.2);
+        }
+        .item-name {
+            font-size: 1.1rem;
+            color: #ffffff;
+            margin-bottom: 2px;
+        }
+        .item-desc {
+            font-size: 0.9rem;
+            color: #a8b2c1;
+            line-height: 1.4;
+        }
+        .highlight {
+            color: #ffd700;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.85rem;
+            color: #6c7a8a;
+            font-style: italic;
+        }
+        @media (max-width: 500px) {
+            .menu-card { padding: 30px 20px; }
+            h1 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-card">
+        <h1>🎄 Новогоднее меню 🎄</h1>
+        <p class="subtitle">С любовью, для тебя</p>
+
+        <div class="section">
+            <div class="section-title">Закуски</div>
+            <div class="item">
+                <div class="item-name">Жареные креветки</div>
+                <div class="item-desc">Подавать горячими, с чесноком и лимоном</div>
+            </div>
+            <div class="item">
+                <div class="item-name">Сырная нарезка</div>
+                <div class="item-desc">С мёдом, орехами и виноградом</div>
+            </div>
+            <div class="item">
+                <div class="item-name">Тарталетки с творожным сыром и огурцом</div>
+                <div class="item-desc">Лёгкие, свежие, с укропом и чесноком</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Салат</div>
+            <div class="item">
+                <div class="item-name">Руккола с грушей и голубым сыром</div>
+                <div class="item-desc">Заправка: оливковое масло + лимонный сок</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Главное блюдо</div>
+            <div class="item">
+                <div class="item-name highlight">Лазанья болоньезе</div>
+                <div class="item-desc">Сердце нашего стола</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Десерт</div>
+            <div class="item">
+                <div class="item-name">Лёгкое апельсиновое желе</div>
+                <div class="item-desc">Свежий цитрусовый финал</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Напитки</div>
+            <div class="item">
+                <div class="item-name">Апельсиновый сок</div>
+                <div class="item-desc">Можно с содовой и льдом — домашний лимонад</div>
+            </div>
+            <div class="item">
+                <div class="item-name">Клюквенный морс</div>
+                <div class="item-desc">По желанию, для приятной кислинки</div>
+            </div>
+        </div>
+
+        <div class="footer">С Новым годом! ✨</div>
+    </div>
+</body>
+</html>
